@@ -1,0 +1,386 @@
+[
+  {
+    "id": "1797710714821",
+    "timestamp": 1797710714821,
+    "request": {
+      "id": "1797710714639",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/api/assess",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"connecting_station\": \"CNB\",\n    \"incoming\": {\n        \"train_number\": \"15134\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"outgoing\": {\n        \"train_number\": \"12419\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"transfer\": {\n        \"base_minutes\": 15,\n        \"luggage\": false,\n        \"mobility_assistance\": false,\n        \"platform_unknown\": true\n    },\n    \"incoming_delay\": {\n        \"lower_delay\": 45,\n        \"estimated_delay\": 60,\n        \"upper_delay\": 90\n    }\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "access-control-allow-origin": "http://127.0.0.1:5173",
+        "connection": "close",
+        "content-length": "2164",
+        "content-type": "application/json",
+        "date": "Sat, 19 Dec 2026 20:05:14 GMT",
+        "server": "Werkzeug/3.1.9 Python/3.14.2",
+        "vary": "Origin"
+      },
+      "body": "{\n  \"arrival_interval\": {\n    \"estimated_delay\": 60.0,\n    \"lower_delay\": 45.0,\n    \"source\": \"User-supplied simulation\",\n    \"upper_delay\": 90.0\n  },\n  \"arrival_profile\": {\n    \"event_type\": \"arrival\",\n    \"mean_delay\": -16.0,\n    \"p10\": -21.2,\n    \"p50\": -14.0,\n    \"p90\": -11.6,\n    \"sample_count\": 3,\n    \"sample_support\": \"Limited\",\n    \"station_code\": \"CNB\",\n    \"train_number\": \"15134\"\n  },\n  \"assessment\": {\n    \"arrival_data_source\": \"User-supplied simulation\",\n    \"departure_data_source\": \"Historical profile\",\n    \"estimated_arrival\": \"2026-12-16T08:00:00+05:30\",\n    \"estimated_departure\": \"2026-12-16T07:53:30+05:30\",\n    \"expected_margin\": -26.5,\n    \"lower_margin\": -69.2,\n    \"reason\": \"The margin interval includes zero, so the connection may be missed.\",\n    \"risk_status\": \"At risk\",\n    \"scheduled_arrival\": \"2026-12-16T07:00:00+05:30\",\n    \"scheduled_departure\": \"2026-12-16T07:36:00+05:30\",\n    \"transfer_minutes\": 20,\n    \"upper_margin\": 40.2\n  },\n  \"connecting_station\": \"CNB\",\n  \"connecting_train\": {\n    \"scheduled_time\": \"2026-12-16T07:36:00+05:30\",\n    \"seq\": 3,\n    \"start_date\": \"2026-12-16\",\n    \"station_code\": \"CNB\",\n    \"train_name\": \"GOMTI EXPRESS\",\n    \"train_number\": \"12419\"\n  },\n  \"data_mode\": \"historical_replay\",\n  \"departure_interval\": {\n    \"estimated_delay\": 17.5,\n    \"lower_delay\": 4.8,\n    \"source\": \"Historical profile\",\n    \"upper_delay\": 69.2\n  },\n  \"departure_profile\": {\n    \"event_type\": \"departure\",\n    \"mean_delay\": 32.0,\n    \"p10\": 4.8,\n    \"p50\": 17.5,\n    \"p90\": 69.2,\n    \"sample_count\": 10,\n    \"sample_support\": \"Moderate\",\n    \"station_code\": \"CNB\",\n    \"train_number\": \"12419\"\n  },\n  \"disclaimer\": \"Historical assessment only. Live train operation and passenger connection success are not guaranteed.\",\n  \"incoming_train\": {\n    \"scheduled_time\": \"2026-12-16T07:00:00+05:30\",\n    \"seq\": 3,\n    \"start_date\": \"2026-12-16\",\n    \"station_code\": \"CNB\",\n    \"train_name\": \"AMRIT BHARAT EX\",\n    \"train_number\": \"15134\"\n  },\n  \"simulation\": true,\n  \"success\": true,\n  \"transfer\": {\n    \"breakdown\": {\n      \"base_transfer\": 15,\n      \"unknown_platform\": 5\n    },\n    \"required_transfer_minutes\": 20\n  }\n}\n",
+      "time": 160,
+      "size": 2164,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1797710742798",
+    "timestamp": 1797710742798,
+    "request": {
+      "id": "1797710742659",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/api/assess",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"connecting_station\": \"CNB\",\n    \"incoming\": {\n        \"train_number\": \"15134\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"outgoing\": {\n         \"train_number\": \"22415\",\n    \"start_date\": \"2026-12-16\",\n    \"seq\": 3\n    },\n    \"transfer\": {\n        \"base_minutes\": 15,\n        \"luggage\": false,\n        \"mobility_assistance\": false,\n        \"platform_unknown\": true\n    },\n    \"incoming_delay\": {\n        \"lower_delay\": 45,\n        \"estimated_delay\": 60,\n        \"upper_delay\": 90\n    }\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "access-control-allow-origin": "http://127.0.0.1:5173",
+        "connection": "close",
+        "content-length": "2160",
+        "content-type": "application/json",
+        "date": "Sat, 19 Dec 2026 20:05:42 GMT",
+        "server": "Werkzeug/3.1.9 Python/3.14.2",
+        "vary": "Origin"
+      },
+      "body": "{\n  \"arrival_interval\": {\n    \"estimated_delay\": 60.0,\n    \"lower_delay\": 45.0,\n    \"source\": \"User-supplied simulation\",\n    \"upper_delay\": 90.0\n  },\n  \"arrival_profile\": {\n    \"event_type\": \"arrival\",\n    \"mean_delay\": -16.0,\n    \"p10\": -21.2,\n    \"p50\": -14.0,\n    \"p90\": -11.6,\n    \"sample_count\": 3,\n    \"sample_support\": \"Limited\",\n    \"station_code\": \"CNB\",\n    \"train_number\": \"15134\"\n  },\n  \"assessment\": {\n    \"arrival_data_source\": \"User-supplied simulation\",\n    \"departure_data_source\": \"Historical profile\",\n    \"estimated_arrival\": \"2026-12-16T08:00:00+05:30\",\n    \"estimated_departure\": \"2026-12-16T09:38:00+05:30\",\n    \"expected_margin\": 78.0,\n    \"lower_margin\": 43.6,\n    \"reason\": \"The estimated margin remains positive across the interval.\",\n    \"risk_status\": \"Likely feasible\",\n    \"scheduled_arrival\": \"2026-12-16T07:00:00+05:30\",\n    \"scheduled_departure\": \"2026-12-16T09:30:00+05:30\",\n    \"transfer_minutes\": 20,\n    \"upper_margin\": 97.6\n  },\n  \"connecting_station\": \"CNB\",\n  \"connecting_train\": {\n    \"scheduled_time\": \"2026-12-16T09:30:00+05:30\",\n    \"seq\": 3,\n    \"start_date\": \"2026-12-16\",\n    \"station_code\": \"CNB\",\n    \"train_name\": \"VANDE BHARAT EXP\",\n    \"train_number\": \"22415\"\n  },\n  \"data_mode\": \"historical_replay\",\n  \"departure_interval\": {\n    \"estimated_delay\": 8.0,\n    \"lower_delay\": 3.6,\n    \"source\": \"Historical profile\",\n    \"upper_delay\": 12.6\n  },\n  \"departure_profile\": {\n    \"event_type\": \"departure\",\n    \"mean_delay\": 7.78,\n    \"p10\": 3.6,\n    \"p50\": 8.0,\n    \"p90\": 12.6,\n    \"sample_count\": 9,\n    \"sample_support\": \"Limited\",\n    \"station_code\": \"CNB\",\n    \"train_number\": \"22415\"\n  },\n  \"disclaimer\": \"Historical assessment only. Live train operation and passenger connection success are not guaranteed.\",\n  \"incoming_train\": {\n    \"scheduled_time\": \"2026-12-16T07:00:00+05:30\",\n    \"seq\": 3,\n    \"start_date\": \"2026-12-16\",\n    \"station_code\": \"CNB\",\n    \"train_name\": \"AMRIT BHARAT EX\",\n    \"train_number\": \"15134\"\n  },\n  \"simulation\": true,\n  \"success\": true,\n  \"transfer\": {\n    \"breakdown\": {\n      \"base_transfer\": 15,\n      \"unknown_platform\": 5\n    },\n    \"required_transfer_minutes\": 20\n  }\n}\n",
+      "time": 126,
+      "size": 2160,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1797710781337",
+    "timestamp": 1797710781337,
+    "request": {
+      "id": "1797710781286",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/api/assess",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"connecting_station\": \"CNB\",\n    \"incoming\": {\n        \"train_number\": \"15134\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"outgoing\": {\n        \"train_number\": \"12419\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"transfer\": {\n        \"base_minutes\": 15,\n        \"luggage\": false,\n        \"mobility_assistance\": false,\n        \"platform_unknown\": true\n    },\n    \"incoming_delay\": {\n        \"lower_delay\": 45,\n        \"estimated_delay\": 60,\n        \"upper_delay\": 90\n    }\n  \"outgoing_delay\": {\n    \"lower_delay\": 0,\n    \"estimated_delay\": 0,\n    \"upper_delay\": 0\n}\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 400,
+      "statusText": "BAD REQUEST",
+      "headers": {
+        "access-control-allow-origin": "http://127.0.0.1:5173",
+        "connection": "close",
+        "content-length": "66",
+        "content-type": "application/json",
+        "date": "Sat, 19 Dec 2026 20:06:21 GMT",
+        "server": "Werkzeug/3.1.9 Python/3.14.2",
+        "vary": "Origin"
+      },
+      "body": "{\n  \"error\": \"Valid JSON body is required.\",\n  \"success\": false\n}\n",
+      "time": 25,
+      "size": 66,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1797710800243",
+    "timestamp": 1797710800243,
+    "request": {
+      "id": "1797710800220",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/api/assess",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"connecting_station\": \"CNB\",\n    \"incoming\": {\n        \"train_number\": \"15134\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"outgoing\": {\n        \"train_number\": \"12419\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"transfer\": {\n        \"base_minutes\": 15,\n        \"luggage\": false,\n        \"mobility_assistance\": false,\n        \"platform_unknown\": true\n    },\n    \"incoming_delay\": {\n        \"lower_delay\": 45,\n        \"estimated_delay\": 60,\n        \"upper_delay\": 90\n    }\n  \"outgoing_delay\": {\n    \"lower_delay\": 0,\n    \"estimated_delay\": 0,\n    \"upper_delay\": 0\n}\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 400,
+      "statusText": "BAD REQUEST",
+      "headers": {
+        "access-control-allow-origin": "http://127.0.0.1:5173",
+        "connection": "close",
+        "content-length": "66",
+        "content-type": "application/json",
+        "date": "Sat, 19 Dec 2026 20:06:40 GMT",
+        "server": "Werkzeug/3.1.9 Python/3.14.2",
+        "vary": "Origin"
+      },
+      "body": "{\n  \"error\": \"Valid JSON body is required.\",\n  \"success\": false\n}\n",
+      "time": 8,
+      "size": 66,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1797710832331",
+    "timestamp": 1797710832331,
+    "request": {
+      "id": "1797710832282",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/api/assess",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"connecting_station\": \"CNB\",\n    \"incoming\": {\n        \"train_number\": \"15134\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"outgoing\": {\n        \"train_number\": \"12419\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"transfer\": {\n        \"base_minutes\": 15,\n        \"luggage\": false,\n        \"mobility_assistance\": false,\n        \"platform_unknown\": true\n    },\n    \"incoming_delay\": {\n        \"lower_delay\": 45,\n        \"estimated_delay\": 60,\n        \"upper_delay\": 90\n    }\n  \"outgoing_delay\": {\n    \"lower_delay\": 0,\n    \"estimated_delay\": 0,\n    \"upper_delay\": 0\n}\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 400,
+      "statusText": "BAD REQUEST",
+      "headers": {
+        "access-control-allow-origin": "http://127.0.0.1:5173",
+        "connection": "close",
+        "content-length": "66",
+        "content-type": "application/json",
+        "date": "Sat, 19 Dec 2026 20:07:12 GMT",
+        "server": "Werkzeug/3.1.9 Python/3.14.2",
+        "vary": "Origin"
+      },
+      "body": "{\n  \"error\": \"Valid JSON body is required.\",\n  \"success\": false\n}\n",
+      "time": 31,
+      "size": 66,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1797710890677",
+    "timestamp": 1797710890677,
+    "request": {
+      "id": "1797710890548",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/api/assess",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "\n{\n    \"connecting_station\": \"CNB\",\n    \"incoming\": {\n        \"train_number\": \"15134\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"outgoing\": {\n        \"train_number\": \"12419\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"transfer\": {\n        \"base_minutes\": 15,\n        \"luggage\": false,\n        \"mobility_assistance\": false,\n        \"platform_unknown\": true\n    },\n    \"incoming_delay\": {\n        \"lower_delay\": 45,\n        \"estimated_delay\": 60,\n        \"upper_delay\": 90\n    },\n  \"outgoing_delay\": {\n    \"lower_delay\": 0,\n    \"estimated_delay\": 0,\n    \"upper_delay\": 0\n}\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "access-control-allow-origin": "http://127.0.0.1:5173",
+        "connection": "close",
+        "content-length": "2162",
+        "content-type": "application/json",
+        "date": "Sat, 19 Dec 2026 20:08:10 GMT",
+        "server": "Werkzeug/3.1.9 Python/3.14.2",
+        "vary": "Origin"
+      },
+      "body": "{\n  \"arrival_interval\": {\n    \"estimated_delay\": 60.0,\n    \"lower_delay\": 45.0,\n    \"source\": \"User-supplied simulation\",\n    \"upper_delay\": 90.0\n  },\n  \"arrival_profile\": {\n    \"event_type\": \"arrival\",\n    \"mean_delay\": -16.0,\n    \"p10\": -21.2,\n    \"p50\": -14.0,\n    \"p90\": -11.6,\n    \"sample_count\": 3,\n    \"sample_support\": \"Limited\",\n    \"station_code\": \"CNB\",\n    \"train_number\": \"15134\"\n  },\n  \"assessment\": {\n    \"arrival_data_source\": \"User-supplied simulation\",\n    \"departure_data_source\": \"User-supplied simulation\",\n    \"estimated_arrival\": \"2026-12-16T08:00:00+05:30\",\n    \"estimated_departure\": \"2026-12-16T07:36:00+05:30\",\n    \"expected_margin\": -44.0,\n    \"lower_margin\": -74.0,\n    \"reason\": \"Even the optimistic transfer margin is negative.\",\n    \"risk_status\": \"Likely missed\",\n    \"scheduled_arrival\": \"2026-12-16T07:00:00+05:30\",\n    \"scheduled_departure\": \"2026-12-16T07:36:00+05:30\",\n    \"transfer_minutes\": 20,\n    \"upper_margin\": -29.0\n  },\n  \"connecting_station\": \"CNB\",\n  \"connecting_train\": {\n    \"scheduled_time\": \"2026-12-16T07:36:00+05:30\",\n    \"seq\": 3,\n    \"start_date\": \"2026-12-16\",\n    \"station_code\": \"CNB\",\n    \"train_name\": \"GOMTI EXPRESS\",\n    \"train_number\": \"12419\"\n  },\n  \"data_mode\": \"historical_replay\",\n  \"departure_interval\": {\n    \"estimated_delay\": 0.0,\n    \"lower_delay\": 0.0,\n    \"source\": \"User-supplied simulation\",\n    \"upper_delay\": 0.0\n  },\n  \"departure_profile\": {\n    \"event_type\": \"departure\",\n    \"mean_delay\": 32.0,\n    \"p10\": 4.8,\n    \"p50\": 17.5,\n    \"p90\": 69.2,\n    \"sample_count\": 10,\n    \"sample_support\": \"Moderate\",\n    \"station_code\": \"CNB\",\n    \"train_number\": \"12419\"\n  },\n  \"disclaimer\": \"Historical assessment only. Live train operation and passenger connection success are not guaranteed.\",\n  \"incoming_train\": {\n    \"scheduled_time\": \"2026-12-16T07:00:00+05:30\",\n    \"seq\": 3,\n    \"start_date\": \"2026-12-16\",\n    \"station_code\": \"CNB\",\n    \"train_name\": \"AMRIT BHARAT EX\",\n    \"train_number\": \"15134\"\n  },\n  \"simulation\": true,\n  \"success\": true,\n  \"transfer\": {\n    \"breakdown\": {\n      \"base_transfer\": 15,\n      \"unknown_platform\": 5\n    },\n    \"required_transfer_minutes\": 20\n  }\n}\n",
+      "time": 124,
+      "size": 2162,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1797711340852",
+    "timestamp": 1797711340852,
+    "request": {
+      "id": "1797711340807",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/api/recover",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"connecting_station\": \"CNB\",\n    \"destination_station\": \"NDLS\",\n    \"assessment_time\": \"2026-12-16T06:30:00+05:30\",\n    \"search_hours\": 24,\n    \"max_results\": 5,\n    \"incoming\": {\n        \"train_number\": \"15134\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"outgoing\": {\n        \"train_number\": \"12419\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"transfer\": {\n        \"base_minutes\": 15,\n        \"luggage\": false,\n        \"mobility_assistance\": false,\n        \"platform_unknown\": true\n    },\n    \"incoming_delay\": {\n        \"lower_delay\": 45,\n        \"estimated_delay\": 60,\n        \"upper_delay\": 90\n    }\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 404,
+      "statusText": "NOT FOUND",
+      "headers": {
+        "access-control-allow-origin": "http://127.0.0.1:5173",
+        "connection": "close",
+        "content-length": "207",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sat, 19 Dec 2026 20:15:40 GMT",
+        "server": "Werkzeug/3.1.9 Python/3.14.2",
+        "vary": "Origin"
+      },
+      "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+      "time": 25,
+      "size": 207,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1797711360899",
+    "timestamp": 1797711360899,
+    "request": {
+      "id": "1797711360584",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/api/recover",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n    \"connecting_station\": \"CNB\",\n    \"destination_station\": \"NDLS\",\n    \"assessment_time\": \"2026-12-16T06:30:00+05:30\",\n    \"search_hours\": 24,\n    \"max_results\": 5,\n    \"incoming\": {\n        \"train_number\": \"15134\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"outgoing\": {\n        \"train_number\": \"12419\",\n        \"start_date\": \"2026-12-16\",\n        \"seq\": 3\n    },\n    \"transfer\": {\n        \"base_minutes\": 15,\n        \"luggage\": false,\n        \"mobility_assistance\": false,\n        \"platform_unknown\": true\n    },\n    \"incoming_delay\": {\n        \"lower_delay\": 45,\n        \"estimated_delay\": 60,\n        \"upper_delay\": 90\n    }\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "access-control-allow-origin": "http://127.0.0.1:5173",
+        "connection": "close",
+        "content-length": "49345",
+        "content-type": "application/json",
+        "date": "Sat, 19 Dec 2026 20:16:00 GMT",
+        "server": "Werkzeug/3.1.9 Python/3.14.2",
+        "vary": "Origin"
+      },
+      "body": "{\n  \"assessment_time\": \"2026-12-16T06:30:00+05:30\",\n  \"data_mode\": \"historical_replay\",\n  \"destination_station\": \"NDLS\",\n  \"disclaimer\": \"Recommendations are based on historical railway data. Current train operation, cancellation status and seat availability are not verified.\",\n  \"original_connection\": {\n    \"arrival_interval\": {\n      \"estimated_delay\": 60.0,\n      \"lower_delay\": 45.0,\n      \"source\": \"User-supplied simulation\",\n      \"upper_delay\": 90.0\n    },\n    \"arrival_profile\": {\n      \"event_type\": \"arrival\",\n      \"mean_delay\": -16.0,\n      \"p10\": -21.2,\n      \"p50\": -14.0,\n      \"p90\": -11.6,\n      \"sample_count\": 3,\n      \"sample_support\": \"Limited\",\n      \"station_code\": \"CNB\",\n      \"train_number\": \"15134\"\n    },\n    \"assessment\": {\n      \"arrival_data_source\": \"User-supplied simulation\",\n      \"departure_data_source\": \"Historical profile\",\n      \"estimated_arrival\": \"2026-12-16T08:00:00+05:30\",\n      \"estimated_departure\": \"2026-12-16T07:53:30+05:30\",\n      \"expected_margin\": -26.5,\n      \"lower_margin\": -69.2,\n      \"reason\": \"The margin interval includes zero, so the connection may be missed.\",\n      \"risk_status\": \"At risk\",\n      \"scheduled_arrival\": \"2026-12-16T07:00:00+05:30\",\n      \"scheduled_departure\": \"2026-12-16T07:36:00+05:30\",\n      \"transfer_minutes\": 20,\n      \"upper_margin\": 40.2\n    },\n    \"connecting_station\": \"CNB\",\n    \"connecting_train\": {\n      \"scheduled_time\": \"2026-12-16T07:36:00+05:30\",\n      \"seq\": 3,\n      \"start_date\": \"2026-12-16\",\n      \"station_code\": \"CNB\",\n      \"train_name\": \"GOMTI EXPRESS\",\n      \"train_number\": \"12419\"\n    },\n    \"data_mode\": \"historical_replay\",\n    \"departure_interval\": {\n      \"estimated_delay\": 17.5,\n      \"lower_delay\": 4.8,\n      \"source\": \"Historical profile\",\n      \"upper_delay\": 69.2\n    },\n    \"departure_profile\": {\n      \"event_type\": \"departure\",\n      \"mean_delay\": 32.0,\n      \"p10\": 4.8,\n      \"p50\": 17.5,\n      \"p90\": 69.2,\n      \"sample_count\": 10,\n      \"sample_support\": \"Moderate\",\n      \"station_code\": \"CNB\",\n      \"train_number\": \"12419\"\n    },\n    \"disclaimer\": \"Historical assessment only. Live train operation and passenger connection success are not guaranteed.\",\n    \"incoming_train\": {\n      \"scheduled_time\": \"2026-12-16T07:00:00+05:30\",\n      \"seq\": 3,\n      \"start_date\": \"2026-12-16\",\n      \"station_code\": \"CNB\",\n      \"train_name\": \"AMRIT BHARAT EX\",\n      \"train_number\": \"15134\"\n    },\n    \"simulation\": true,\n    \"success\": true,\n    \"transfer\": {\n      \"breakdown\": {\n        \"base_transfer\": 15,\n        \"unknown_platform\": 5\n      },\n      \"required_transfer_minutes\": 20\n    }\n  },\n  \"recovery\": {\n    \"all_alternatives\": [\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 9,\n        \"destination_samples\": 9,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T13:59:24+05:30\",\n        \"estimated_departure\": \"2026-12-16T09:38:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T14:03:00+05:30\",\n        \"expected_margin\": 78.0,\n        \"explanation\": \"VANDE BHARAT EXP is a suitable alternative because its estimated transfer-margin interval remains positive (43.6 to 97.6 minutes). Estimated destination arrival: 16 Dec, 02:03 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 9,\n        \"latest_destination_arrival\": \"2026-12-16T14:10:24+05:30\",\n        \"lower_margin\": 43.6,\n        \"rank\": 1,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T09:30:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T14:05:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"VANDE BHARAT EXP\",\n        \"train_number\": \"22415\",\n        \"upper_margin\": 97.6\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T15:48:00+05:30\",\n        \"estimated_departure\": \"2026-12-16T10:10:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T15:53:00+05:30\",\n        \"expected_margin\": 110.0,\n        \"explanation\": \"SWATANTRA S EXP is a suitable alternative because its estimated transfer-margin interval remains positive (73.0 to 144.1 minutes). Estimated destination arrival: 16 Dec, 03:53 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-16T17:01:00+05:30\",\n        \"lower_margin\": 73.0,\n        \"rank\": 2,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T09:40:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T15:45:00+05:30\",\n        \"start_date\": \"2026-12-15\",\n        \"train_name\": \"SWATANTRA S EXP\",\n        \"train_number\": \"12561\",\n        \"upper_margin\": 144.1\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T22:21:30+05:30\",\n        \"estimated_departure\": \"2026-12-16T17:02:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T22:32:00+05:30\",\n        \"expected_margin\": 522.0,\n        \"explanation\": \"SWARAN SHATABDI is a suitable alternative because its estimated transfer-margin interval remains positive (485.9 to 539.1 minutes). Estimated destination arrival: 16 Dec, 10:32 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-16T22:47:30+05:30\",\n        \"lower_margin\": 485.9,\n        \"rank\": 3,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T16:53:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T22:35:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"SWARAN SHATABDI\",\n        \"train_number\": \"12003\",\n        \"upper_margin\": 539.1\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 8,\n        \"destination_samples\": 9,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T23:02:36+05:30\",\n        \"estimated_departure\": \"2026-12-16T18:43:30+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T23:06:00+05:30\",\n        \"expected_margin\": 623.5,\n        \"explanation\": \"VANDE BHARAT EX is a suitable alternative because its estimated transfer-margin interval remains positive (587.8 to 642.0 minutes). Estimated destination arrival: 16 Dec, 11:06 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 8,\n        \"latest_destination_arrival\": \"2026-12-16T23:37:24+05:30\",\n        \"lower_margin\": 587.8,\n        \"rank\": 4,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T18:32:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T23:00:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"VANDE BHARAT EX\",\n        \"train_number\": \"22435\",\n        \"upper_margin\": 642.0\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T03:56:42+05:30\",\n        \"estimated_departure\": \"2026-12-16T22:41:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T04:06:00+05:30\",\n        \"expected_margin\": 861.0,\n        \"explanation\": \"MAHABODHI EXP is a suitable alternative because its estimated transfer-margin interval remains positive (803.9 to 887.3 minutes). Estimated destination arrival: 17 Dec, 04:06 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T04:20:30+05:30\",\n        \"lower_margin\": 803.9,\n        \"rank\": 5,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T22:10:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T04:10:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"MAHABODHI EXP\",\n        \"train_number\": \"12397\",\n        \"upper_margin\": 887.3\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T05:02:24+05:30\",\n        \"estimated_departure\": \"2026-12-16T23:36:30+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T05:24:00+05:30\",\n        \"expected_margin\": 916.5,\n        \"explanation\": \"BIHAR S KRANTI is a suitable alternative because its estimated transfer-margin interval remains positive (837.7 to 1019.5 minutes). Estimated destination arrival: 17 Dec, 05:24 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T07:04:18+05:30\",\n        \"lower_margin\": 837.7,\n        \"rank\": 6,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T22:45:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T05:05:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"BIHAR S KRANTI\",\n        \"train_number\": \"12565\",\n        \"upper_margin\": 1019.5\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T05:04:48+05:30\",\n        \"estimated_departure\": \"2026-12-16T23:39:30+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T05:25:00+05:30\",\n        \"expected_margin\": 919.5,\n        \"explanation\": \"GORAKHDHAM EXP is a suitable alternative because its estimated transfer-margin interval remains positive (877.8 to 986.4 minutes). Estimated destination arrival: 17 Dec, 05:25 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T06:22:24+05:30\",\n        \"lower_margin\": 877.8,\n        \"rank\": 7,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T23:23:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T05:15:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"GORAKHDHAM EXP\",\n        \"train_number\": \"12555\",\n        \"upper_margin\": 986.4\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T05:44:24+05:30\",\n        \"estimated_departure\": \"2026-12-16T23:55:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T05:52:30+05:30\",\n        \"expected_margin\": 935.0,\n        \"explanation\": \"SHRAM SHKTI EXP is a suitable alternative because its estimated transfer-margin interval remains positive (905.0 to 951.1 minutes). Estimated destination arrival: 17 Dec, 05:52 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T06:01:06+05:30\",\n        \"lower_margin\": 905.0,\n        \"rank\": 8,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T23:55:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T05:55:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"SHRAM SHKTI EXP\",\n        \"train_number\": \"12451\",\n        \"upper_margin\": 951.1\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 8,\n        \"destination_samples\": 8,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T06:05:00+05:30\",\n        \"estimated_departure\": \"2026-12-17T00:49:30+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T06:10:30+05:30\",\n        \"expected_margin\": 989.5,\n        \"explanation\": \"VANDE BHARAT SL is a suitable alternative because its estimated transfer-margin interval remains positive (955.7 to 1009.8 minutes). Estimated destination arrival: 17 Dec, 06:10 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 8,\n        \"latest_destination_arrival\": \"2026-12-17T06:27:24+05:30\",\n        \"lower_margin\": 955.7,\n        \"rank\": 9,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T00:45:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T06:10:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"VANDE BHARAT SL\",\n        \"train_number\": \"27421\",\n        \"upper_margin\": 1009.8\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T07:21:48+05:30\",\n        \"estimated_departure\": \"2026-12-17T01:04:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T07:24:00+05:30\",\n        \"expected_margin\": 1004.0,\n        \"explanation\": \"PRAYAGRAJ EXP is a suitable alternative because its estimated transfer-margin interval remains positive (962.3 to 1032.3 minutes). Estimated destination arrival: 17 Dec, 07:24 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T07:30:30+05:30\",\n        \"lower_margin\": 962.3,\n        \"rank\": 10,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T00:30:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T07:15:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"PRAYAGRAJ EXP\",\n        \"train_number\": \"12417\",\n        \"upper_margin\": 1032.3\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T07:42:54+05:30\",\n        \"estimated_departure\": \"2026-12-17T02:32:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T07:51:00+05:30\",\n        \"expected_margin\": 1092.0,\n        \"explanation\": \"RJPB TEJAS RAJ is a suitable alternative because its estimated transfer-margin interval remains positive (1056.5 to 1112.6 minutes). Estimated destination arrival: 17 Dec, 07:51 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T08:07:42+05:30\",\n        \"lower_margin\": 1056.5,\n        \"rank\": 11,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T02:20:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T07:55:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"RJPB TEJAS RAJ\",\n        \"train_number\": \"12309\",\n        \"upper_margin\": 1112.6\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T06:51:24+05:30\",\n        \"estimated_departure\": \"2026-12-17T01:40:30+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T08:01:00+05:30\",\n        \"expected_margin\": 1040.5,\n        \"explanation\": \"VAISHALI EXP is a suitable alternative because its estimated transfer-margin interval remains positive (905.7 to 1105.8 minutes). Estimated destination arrival: 17 Dec, 08:01 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T09:29:00+05:30\",\n        \"lower_margin\": 905.7,\n        \"rank\": 12,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T23:45:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T06:45:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"VAISHALI EXP\",\n        \"train_number\": \"15565\",\n        \"upper_margin\": 1105.8\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T07:59:30+05:30\",\n        \"estimated_departure\": \"2026-12-17T02:57:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T08:36:30+05:30\",\n        \"expected_margin\": 1117.0,\n        \"explanation\": \"S KRANTI SUP EX is a suitable alternative because its estimated transfer-margin interval remains positive (1077.6 to 1145.0 minutes). Estimated destination arrival: 17 Dec, 08:36 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T09:34:24+05:30\",\n        \"lower_margin\": 1077.6,\n        \"rank\": 13,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T02:30:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T08:05:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"S KRANTI SUP EX\",\n        \"train_number\": \"12393\",\n        \"upper_margin\": 1145.0\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T08:28:18+05:30\",\n        \"estimated_departure\": \"2026-12-17T03:03:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T08:37:30+05:30\",\n        \"expected_margin\": 1123.0,\n        \"explanation\": \"SHIV GANGA EXP is a suitable alternative because its estimated transfer-margin interval remains positive (1086.6 to 1146.2 minutes). Estimated destination arrival: 17 Dec, 08:37 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T09:10:48+05:30\",\n        \"lower_margin\": 1086.6,\n        \"rank\": 14,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T02:50:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T08:30:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"SHIV GANGA EXP\",\n        \"train_number\": \"12559\",\n        \"upper_margin\": 1146.2\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 8,\n        \"destination_samples\": 8,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T10:06:06+05:30\",\n        \"estimated_departure\": \"2026-12-17T05:07:30+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T10:12:30+05:30\",\n        \"expected_margin\": 1247.5,\n        \"explanation\": \"RAJDHANI EXPRES is a suitable alternative because its estimated transfer-margin interval remains positive (1205.0 to 1275.0 minutes). Estimated destination arrival: 17 Dec, 10:12 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 8,\n        \"latest_destination_arrival\": \"2026-12-17T10:27:54+05:30\",\n        \"lower_margin\": 1205.0,\n        \"rank\": 15,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T04:50:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T10:05:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"RAJDHANI EXPRES\",\n        \"train_number\": \"12301\",\n        \"upper_margin\": 1275.0\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 5,\n        \"destination_samples\": 5,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T10:31:00+05:30\",\n        \"estimated_departure\": \"2026-12-17T05:34:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T10:49:00+05:30\",\n        \"expected_margin\": 1274.0,\n        \"explanation\": \"BKN DURONTO EXP is a suitable alternative because its estimated transfer-margin interval remains positive (1240.4 to 1296.2 minutes). Estimated destination arrival: 17 Dec, 10:49 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 5,\n        \"latest_destination_arrival\": \"2026-12-17T11:22:12+05:30\",\n        \"lower_margin\": 1240.4,\n        \"rank\": 16,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T05:30:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T11:00:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"BKN DURONTO EXP\",\n        \"train_number\": \"12259\",\n        \"upper_margin\": 1296.2\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T10:35:36+05:30\",\n        \"estimated_departure\": \"2026-12-17T05:32:30+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T10:58:00+05:30\",\n        \"expected_margin\": 1272.5,\n        \"explanation\": \"RAJDHANI EXPRES is a suitable alternative because its estimated transfer-margin interval remains positive (1230.0 to 1300.1 minutes). Estimated destination arrival: 17 Dec, 10:58 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T11:14:24+05:30\",\n        \"lower_margin\": 1230.0,\n        \"rank\": 17,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T05:20:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T10:50:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"RAJDHANI EXPRES\",\n        \"train_number\": \"12313\",\n        \"upper_margin\": 1300.1\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T10:48:18+05:30\",\n        \"estimated_departure\": \"2026-12-17T06:48:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T12:00:30+05:30\",\n        \"expected_margin\": 1348.0,\n        \"explanation\": \"RAJDHANI EXP is a suitable alternative because its estimated transfer-margin interval remains positive (1233.0 to 1408.1 minutes). Estimated destination arrival: 17 Dec, 12:00 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T12:39:11.999999999+05:30\",\n        \"lower_margin\": 1233.0,\n        \"rank\": 18,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T05:00:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T10:30:00+05:30\",\n        \"start_date\": \"2026-12-15\",\n        \"train_name\": \"RAJDHANI EXP\",\n        \"train_number\": \"12423\",\n        \"upper_margin\": 1408.1\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T11:52:48+05:30\",\n        \"estimated_departure\": \"2026-12-17T04:27:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T12:08:00+05:30\",\n        \"expected_margin\": 1207.0,\n        \"explanation\": \"MAGADH EXP is a suitable alternative because its estimated transfer-margin interval remains positive (1160.7 to 1240.6 minutes). Estimated destination arrival: 17 Dec, 12:08 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T12:38:24+05:30\",\n        \"lower_margin\": 1160.7,\n        \"rank\": 19,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-17T04:05:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T12:00:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"MAGADH EXP\",\n        \"train_number\": \"20801\",\n        \"upper_margin\": 1240.6\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 4,\n        \"destination_samples\": 4,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess NPBR SSB SPL reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 4,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T00:17:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T09:15:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"NPBR SSB SPL\",\n        \"train_number\": \"04163\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 4,\n        \"destination_samples\": 4,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess SHATABDI EXP reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 4,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T06:00:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T11:20:00+05:30\",\n        \"start_date\": \"2026-12-17\",\n        \"train_name\": \"SHATABDI EXP\",\n        \"train_number\": \"12033\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 3,\n        \"destination_samples\": 3,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess TEJAS RAJ EXP reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 3,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T04:40:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T09:55:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"TEJAS RAJ EXP\",\n        \"train_number\": \"22811\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 3,\n        \"destination_samples\": 3,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess RNC NDLS RAJ EX reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 3,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T05:40:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T11:10:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"RNC NDLS RAJ EX\",\n        \"train_number\": \"20839\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 4,\n        \"destination_samples\": 2,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess POORVA EXPRESS reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 2,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T00:07:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T06:20:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"POORVA EXPRESS\",\n        \"train_number\": \"12381\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 1,\n        \"destination_samples\": 1,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess DURONTO EXPRESS reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 1,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T00:55:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T06:55:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"DURONTO EXPRESS\",\n        \"train_number\": \"12281\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 9,\n        \"destination_samples\": 9,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T12:37:36+05:30\",\n        \"estimated_departure\": \"2026-12-16T07:30:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T12:40:00+05:30\",\n        \"expected_margin\": -50.0,\n        \"explanation\": \"IRCTC TEJAS EXP is unlikely to be caught because even its optimistic transfer margin is negative. Estimated destination arrival: 16 Dec, 12:40 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 9,\n        \"latest_destination_arrival\": \"2026-12-16T12:50:48+05:30\",\n        \"lower_margin\": -85.0,\n        \"rank\": null,\n        \"reason\": \"Even the optimistic transfer margin is negative.\",\n        \"recommendation\": \"Not recommended\",\n        \"risk_priority\": 3,\n        \"risk_status\": \"Likely missed\",\n        \"scheduled_departure\": \"2026-12-16T07:25:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T12:40:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"IRCTC TEJAS EXP\",\n        \"train_number\": \"82501\",\n        \"upper_margin\": -27.8\n      }\n    ],\n    \"backup_count\": 0,\n    \"backup_options\": [],\n    \"connecting_station\": \"CNB\",\n    \"destination_station\": \"NDLS\",\n    \"feasible_count\": 19,\n    \"insufficient_data_count\": 6,\n    \"likely_missed_count\": 1,\n    \"message\": \"Historically feasible alternatives found.\",\n    \"mode\": \"historical_replay\",\n    \"recommended\": [\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 9,\n        \"destination_samples\": 9,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T13:59:24+05:30\",\n        \"estimated_departure\": \"2026-12-16T09:38:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T14:03:00+05:30\",\n        \"expected_margin\": 78.0,\n        \"explanation\": \"VANDE BHARAT EXP is a suitable alternative because its estimated transfer-margin interval remains positive (43.6 to 97.6 minutes). Estimated destination arrival: 16 Dec, 02:03 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 9,\n        \"latest_destination_arrival\": \"2026-12-16T14:10:24+05:30\",\n        \"lower_margin\": 43.6,\n        \"rank\": 1,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T09:30:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T14:05:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"VANDE BHARAT EXP\",\n        \"train_number\": \"22415\",\n        \"upper_margin\": 97.6\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T15:48:00+05:30\",\n        \"estimated_departure\": \"2026-12-16T10:10:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T15:53:00+05:30\",\n        \"expected_margin\": 110.0,\n        \"explanation\": \"SWATANTRA S EXP is a suitable alternative because its estimated transfer-margin interval remains positive (73.0 to 144.1 minutes). Estimated destination arrival: 16 Dec, 03:53 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-16T17:01:00+05:30\",\n        \"lower_margin\": 73.0,\n        \"rank\": 2,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T09:40:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T15:45:00+05:30\",\n        \"start_date\": \"2026-12-15\",\n        \"train_name\": \"SWATANTRA S EXP\",\n        \"train_number\": \"12561\",\n        \"upper_margin\": 144.1\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T22:21:30+05:30\",\n        \"estimated_departure\": \"2026-12-16T17:02:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T22:32:00+05:30\",\n        \"expected_margin\": 522.0,\n        \"explanation\": \"SWARAN SHATABDI is a suitable alternative because its estimated transfer-margin interval remains positive (485.9 to 539.1 minutes). Estimated destination arrival: 16 Dec, 10:32 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-16T22:47:30+05:30\",\n        \"lower_margin\": 485.9,\n        \"rank\": 3,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T16:53:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T22:35:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"SWARAN SHATABDI\",\n        \"train_number\": \"12003\",\n        \"upper_margin\": 539.1\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 8,\n        \"destination_samples\": 9,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-16T23:02:36+05:30\",\n        \"estimated_departure\": \"2026-12-16T18:43:30+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-16T23:06:00+05:30\",\n        \"expected_margin\": 623.5,\n        \"explanation\": \"VANDE BHARAT EX is a suitable alternative because its estimated transfer-margin interval remains positive (587.8 to 642.0 minutes). Estimated destination arrival: 16 Dec, 11:06 PM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 8,\n        \"latest_destination_arrival\": \"2026-12-16T23:37:24+05:30\",\n        \"lower_margin\": 587.8,\n        \"rank\": 4,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T18:32:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-16T23:00:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"VANDE BHARAT EX\",\n        \"train_number\": \"22435\",\n        \"upper_margin\": 642.0\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 10,\n        \"destination_samples\": 10,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": \"2026-12-17T03:56:42+05:30\",\n        \"estimated_departure\": \"2026-12-16T22:41:00+05:30\",\n        \"estimated_destination_arrival\": \"2026-12-17T04:06:00+05:30\",\n        \"expected_margin\": 861.0,\n        \"explanation\": \"MAHABODHI EXP is a suitable alternative because its estimated transfer-margin interval remains positive (803.9 to 887.3 minutes). Estimated destination arrival: 17 Dec, 04:06 AM. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 10,\n        \"latest_destination_arrival\": \"2026-12-17T04:20:30+05:30\",\n        \"lower_margin\": 803.9,\n        \"rank\": 5,\n        \"reason\": \"The estimated margin remains positive across the interval.\",\n        \"recommendation\": \"Recommended\",\n        \"risk_priority\": 0,\n        \"risk_status\": \"Likely feasible\",\n        \"scheduled_departure\": \"2026-12-16T22:10:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T04:10:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"MAHABODHI EXP\",\n        \"train_number\": \"12397\",\n        \"upper_margin\": 887.3\n      }\n    ],\n    \"requires_verification\": [\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 4,\n        \"destination_samples\": 4,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess NPBR SSB SPL reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 4,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T00:17:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T09:15:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"NPBR SSB SPL\",\n        \"train_number\": \"04163\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 4,\n        \"destination_samples\": 4,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess SHATABDI EXP reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 4,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T06:00:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T11:20:00+05:30\",\n        \"start_date\": \"2026-12-17\",\n        \"train_name\": \"SHATABDI EXP\",\n        \"train_number\": \"12033\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 3,\n        \"destination_samples\": 3,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess TEJAS RAJ EXP reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 3,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T04:40:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T09:55:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"TEJAS RAJ EXP\",\n        \"train_number\": \"22811\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 3,\n        \"destination_samples\": 3,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess RNC NDLS RAJ EX reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 3,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T05:40:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T11:10:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"RNC NDLS RAJ EX\",\n        \"train_number\": \"20839\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 4,\n        \"destination_samples\": 2,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess POORVA EXPRESS reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 2,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T00:07:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T06:20:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"POORVA EXPRESS\",\n        \"train_number\": \"12381\",\n        \"upper_margin\": null\n      },\n      {\n        \"connecting_station\": \"CNB\",\n        \"departure_samples\": 1,\n        \"destination_samples\": 1,\n        \"destination_station\": \"NDLS\",\n        \"earliest_destination_arrival\": null,\n        \"estimated_departure\": null,\n        \"estimated_destination_arrival\": null,\n        \"expected_margin\": null,\n        \"explanation\": \"Insufficient historical information is available to assess DURONTO EXPRESS reliably. Estimated destination arrival is unavailable. Based on historical replay; current operation and seat availability are not verified.\",\n        \"historical_support\": 1,\n        \"latest_destination_arrival\": null,\n        \"lower_margin\": null,\n        \"rank\": null,\n        \"reason\": \"Reliable delay estimates are unavailable.\",\n        \"recommendation\": \"Requires verification\",\n        \"risk_priority\": 2,\n        \"risk_status\": \"Insufficient data\",\n        \"scheduled_departure\": \"2026-12-17T00:55:00+05:30\",\n        \"scheduled_destination_arrival\": \"2026-12-17T06:55:00+05:30\",\n        \"start_date\": \"2026-12-16\",\n        \"train_name\": \"DURONTO EXPRESS\",\n        \"train_number\": \"12281\",\n        \"upper_margin\": null\n      }\n    ],\n    \"total_alternatives\": 26\n  },\n  \"recovery_suggested\": true,\n  \"search_hours\": 24,\n  \"simulation\": true,\n  \"success\": true\n}\n",
+      "time": 308,
+      "size": 49345,
+      "cookies": []
+    }
+  }
+]

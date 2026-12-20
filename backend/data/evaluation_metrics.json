@@ -1,0 +1,15 @@
+{
+    "total_connections": 13549,
+    "observable_connections": 8212,
+    "evaluated_connections": 6829,
+    "assessment_coverage_percent": 54.95,
+    "arrival_delay_mae_minutes": 8.09,
+    "departure_delay_mae_minutes": 6.96,
+    "transfer_margin_mae_minutes": 11.6,
+    "interval_coverage_percent": 79.19,
+    "feasible_precision_percent": 96.67,
+    "missed_precision_percent": 90.42,
+    "at_risk_actual_missed_percent": 33.14,
+    "baseline_mae_minutes": 14.96,
+    "relative_mae_improvement_percent": 22.46
+}
