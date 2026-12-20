@@ -1,5 +1,6 @@
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
 export async function api(path, body, method = body ? "POST" : "GET") {
-  const response = await fetch("/api/" + path, {
+  const response = await fetch(API_BASE + "/api/" + path, {
     method,
     ...(body
       ? {
@@ -11,7 +12,7 @@ export async function api(path, body, method = body ? "POST" : "GET") {
   const j = await response.json().catch(() => null);
   if (!j || !response.ok || j.success === false)
     throw Error(
-      j?.error || "Flask request failed. Check app.py on port 5000 and retry.",
+      j?.error || "Backend request failed. Check the API URL and server availability.",
     );
   return j;
 }

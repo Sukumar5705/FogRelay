@@ -22,3 +22,6 @@ Dependencies include React, Vite, Manrope via Fontsource and Lucide. Retain orig
 
 ## Station picker
 The bundled directory uses station codes from the supplied stations.csv, with station names adapted from DataMeet Indian Railways by Sanjay and Sajjad (CC0, https://github.com/datameet/railways) and selected display aliases. Names may be historical. Unmatched codes remain searchable. Refresh stations.json and initial replay dates when changing datasets. Train availability and transfer allowances come from Flask. Search direct departures through the following day. Select a suggestion by tapping it or using arrow keys and Enter.
+
+## Production deployment
+Deploy this frontend folder as a Vite project on Vercel or Netlify. Build command: npm run build. Output: dist. Use Node 24. Set VITE_API_BASE_URL to your publicly reachable HTTPS Flask origin (without /api), then build/redeploy. Configure Flask CORS to allow your deployed frontend origin. Alternatively leave the variable blank and reverse-proxy /api to Flask on the same origin. A hosted frontend cannot use your local localhost backend. The backend and railway data must be deployed separately. This package retains the existing planner; the new monitoring dashboard is not included.
