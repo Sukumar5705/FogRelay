@@ -9,14 +9,25 @@ import math
 
 app = Flask(__name__)
 
+FRONTEND_URL = os.getenv(
+    "FRONTEND_URL",
+    "http://localhost:5173"
+).rstrip("/")
+
 CORS(
     app,
     resources={
         r"/api/*": {
             "origins": [
                 "http://localhost:5173",
-                "http://127.0.0.1:5173"
-            ]
+                "http://127.0.0.1:5173",
+                FRONTEND_URL
+            ],
+            "methods": [
+                "GET", "POST", "PUT",
+                "PATCH", "DELETE", "OPTIONS"
+            ],
+            "allow_headers": ["Content-Type", "Authorization"]
         }
     }
 )
@@ -412,17 +423,7 @@ def reassess_journey_record(journey, payload=None):
 
     return journey
 
-# ============================================================
-# FOGRELAY - AUTOMATIC JOURNEY MONITORING
-# ============================================================
 
-import sys
-
-from monitor_api import register_monitor_routes
-
-register_monitor_routes(sys.modules[__name__])
-
-print("FogRelay monitoring APIs initialized.")
 # ============================================================
 # 7. CREATE JOURNEY
 # ============================================================
@@ -661,6 +662,8 @@ def get_backend_capabilities():
             "aws_dynamodb_configured": journey_table is not None,
             "aws_sns_configured": sns_client is not None,
             "live_railway_api": False,
+            "replay_preview": True,
+            "monitor_routes_configured": journey_table is not None,
             "automatic_background_monitoring": False
         }
     })
@@ -1799,10 +1802,14 @@ def health_check():
     })
 
 
+import sys
+from monitor_api import register_monitor_routes
+register_monitor_routes(sys.modules[__name__])
+
 if __name__ == "__main__":
 
     app.run(
         host="127.0.0.1",
         port=5000,
-        debug=True
+        debug=False
     )

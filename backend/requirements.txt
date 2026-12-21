@@ -6,3 +6,4 @@ pyarrow
 requests
 tzdata
 pytest
+boto3[crt]

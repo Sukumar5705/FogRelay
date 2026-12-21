@@ -1,0 +1,17 @@
+{
+  "journey": {
+    "mode": "historical_replay",
+    "connecting_station": "CNB",
+    "destination_station": "NDLS",
+    "incoming": {"train_number": "15206", "start_date": "2026-12-15", "seq": 19},
+    "outgoing": {"train_number": "22415", "start_date": "2026-12-16", "seq": 3},
+    "transfer": {"base_minutes": 20, "platform_unknown": false}
+  },
+  "observations": [
+    {"minute": 0, "incoming": 95, "outgoing": 0},
+    {"minute": 5, "transfer": {"base_minutes": 20, "platform_unknown": true, "luggage": true, "mobility_assistance": true}},
+    {"minute": 6},
+    {"minute": 61, "incoming": 65},
+    {"minute": 65, "incoming": 20, "outgoing": 10}
+  ]
+}

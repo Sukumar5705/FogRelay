@@ -84,7 +84,9 @@ def alternatives(snapshot, incoming, replay_time):
                         incoming, train["departure_interval"], snapshot["transfer_minutes"])
         if result["risk_status"] not in ("Likely feasible", "At risk"):
             continue
-        if parse_time(train["destination_eta"]) < parse_time(result["estimated_departure"]):
+        if parse_time(result["estimated_departure"]) <= replay_time:
+            continue
+        if parse_time(train["destination_eta"]) <= parse_time(result["estimated_departure"]):
             continue
         choices.append({
             "train_number": train["train_number"], "train_name": train["train_name"],
@@ -101,8 +103,48 @@ def alternatives(snapshot, incoming, replay_time):
     return choices[:5]
 
 
+def evaluate_observation(snapshot, step):
+    point = snapshot["observations"][step]
+    clock = parse_time(snapshot["clock_start"]) + timedelta(minutes=point["minute"])
+    transfer = point["transfer_minutes"]
+    details = {"stage": step + 1, "scenario": "Passenger replay",
+               "replay_time": clock.isoformat(), "transfer_minutes": transfer}
+    intervals, missing = {}, []
+    for leg, key in (("incoming", "arrival_profile"), ("outgoing", "departure_profile")):
+        update = point.get(leg, {})
+        age = update.get("age")
+        interval = current_interval(snapshot[key], update.get("delay"), age)
+        intervals[leg] = interval
+        details[leg + "_freshness"] = freshness(age)
+        details[leg + "_last_updated"] = (clock - timedelta(minutes=age)).isoformat() if age is not None else None
+        details[leg + "_estimated_delay"] = update["delay"] if interval else None
+        if not interval:
+            missing.append(leg + " update " + freshness(age)["status"].lower())
+    result = assess(snapshot["arrival"], snapshot["departure"], intervals["incoming"],
+                    intervals["outgoing"], transfer)
+    if missing:
+        result["reason"] = "Cannot assess connection. " + ", ".join(missing).capitalize() + "."
+    result.update(details)
+    result["alternatives"] = alternatives(dict(snapshot, transfer_minutes=transfer),
+                                          intervals["incoming"], clock)
+    return result
+
+
+def decision(previous, result):
+    current = result["risk_status"]
+    if previous == current:
+        return "unchanged"
+    if current == "Likely feasible":
+        return "recovered" if previous else "initially_feasible"
+    if current == "Insufficient data":
+        return "check_updates"
+    return "review_alternatives" if current == "At risk" else "plan_replacement"
+
+
 def evaluate_stage(snapshot, step):
     """One simulated observation. Recalculate, never hard-code a risk label."""
+    if "observations" in snapshot:
+        return evaluate_observation(snapshot, step)
     ap, dp = snapshot["arrival_profile"], snapshot["departure_profile"]
     gap = (parse_time(snapshot["departure"]) -
            parse_time(snapshot["arrival"])).total_seconds() / 60
@@ -166,22 +208,32 @@ def advance(record, now):
     result = evaluate_stage(m["snapshot"], step)
     previous = (m.get("latest") or {}).get("risk_status")
     current = result["risk_status"]
+    result["alert_decision"] = decision(previous, result)
+    result.setdefault("transfer_minutes", m["snapshot"]["transfer_minutes"])
     m["latest"] = result
     m["completed_steps"] = step + 1
-    m["active"] = step + 1 < len(LABELS)
+    m["active"] = step + 1 < m.get("total_steps", len(LABELS))
     m["last_checked_at"] = now.isoformat()
     m["next_due_epoch"] = int(now.timestamp()) + STEP_SECONDS
     m["history"] = (m.get("history", []) + [{
         "stage": step + 1, "risk_status": current,
         "expected_margin": result["expected_margin"],
+        "alert_decision": result["alert_decision"],
+        "transfer_minutes": result["transfer_minutes"],
+        "outgoing_freshness": result["outgoing_freshness"]["status"],
         "freshness": result["incoming_freshness"]["status"],
         "checked_at": now.isoformat()
     }])[-10:]
     record["updated_at"] = now.isoformat()
     record["assessment_count"] = record.get("assessment_count", 0) + 1
     alert = None
-    if previous != current and (current != "Likely feasible" or previous is not None):
+    if result["alert_decision"] not in ("unchanged", "initially_feasible"):
         message = f"Simulated replay: {current}. {result['reason']}"
+        message += f" Allow {result['transfer_minutes']} min to change trains."
+        if current == "Insufficient data":
+            message += " Check both trains with the station before changing plans."
+        else:
+            message += f" Time left after transfer ranges from {result['lower_margin']} to {result['upper_margin']} min."
         choices = result["alternatives"]
         if choices and current in ("At risk", "Likely missed"):
             best = choices[0]
