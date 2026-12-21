@@ -30,11 +30,7 @@ build/
 npm-debug.log*
 
 # Large railway datasets
-*.parquet
-*.csv
-*.xlsx
-*.xpt
-*.pkl
+
 
 # Preserve evaluation metrics
 !**/evaluation_metrics.json
