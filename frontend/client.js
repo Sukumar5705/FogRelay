@@ -4,9 +4,9 @@ export async function api(path, body, method = body ? "POST" : "GET") {
     method,
     ...(body
       ? {
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(body),
-        }
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      }
       : {}),
   });
   const j = await response.json().catch(() => null);
@@ -98,9 +98,9 @@ export async function check(q) {
   const arrival = base.incoming_train.scheduled_time;
   body.assessment_time = new Date(
     Date.parse(arrival) +
-      60000 *
-        ((body.incoming_delay || base.arrival_interval)?.lower_delay ?? 0) -
-      60000,
+    60000 *
+    ((body.incoming_delay || base.arrival_interval)?.lower_delay ?? 0) -
+    60000,
   ).toISOString();
   const result = await api("recover", body);
   const c = result.original_connection;
